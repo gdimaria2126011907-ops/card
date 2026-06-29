@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>
+    /* Card Container */
+    .business-card {
+        display: flex;
+        width: 600px;
+        height: 300px;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        font-family: sans-serif;
+    }
+
+    /* Left Side: Dark Green */
+    .left-side { 
+        background-color: #4b5d47; 
+        color: white; 
+        width: 35%; 
+        padding: 20px; 
+        display: flex; 
+        flex-direction: column; 
+        align-items: center; 
+        justify-content: center; 
+        text-align: center; 
+    }
+
+    /* Right Side: Charcoal Gray */
+    .right-side { 
+        background-color: #3e3e3e; 
+        color: white; 
+        width: 65%; 
+        padding: 30px; 
+        display: flex; 
+        flex-direction: column; 
+        justify-content: center; 
+    }
+
+    .name { font-size: 32px; margin: 0; }
+    .title { font-size: 18px; color: #ccc; text-transform: uppercase; margin: 10px 0; }
+    .info { font-size: 14px; margin: 5px 0; }
+    
+    /* QR Image Styling */
+    .qr-img { width: 80px; margin-top: 15px; background: white; padding: 5px; border-radius: 4px; }
+</style>
+</head>
+<body>
+
+<div class="business-card">
+    <div class="left-side">
+        <strong>TEAM GAVIN</strong>
+        <p>NEVER GIVE UP<br>STILL STRONG</p>
+        <p>EST 2007</p>
+    </div>
+    <div class="right-side">
+        <h1 class="name">Gavin Dimaria</h1>
+        <div class="title">Public Speaker</div>
+        <div class="info">gdimaria2126011907@gmail.com</div>
+        <div class="info">(239)-677-8991</div>
+        <!-- Update src to your new, safe QR code file name -->
+        <img src="qrcode.png" alt="Portfolio QR Code" class="qr-img">
+    </div>
+</div>
+
+</body>
+</html>
